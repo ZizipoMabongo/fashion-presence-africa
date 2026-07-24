@@ -1,0 +1,30 @@
+/*
+# Fashion Presence Africa - Seed More Designs (Batch 2)
+*/
+
+INSERT INTO designs (designer_id, title, description, category_id, rights_type, exclusive_price, non_exclusive_price, views, saves, purchases, status, featured, created_at) VALUES
+('a1111111-1111-1111-1111-111111111111', 'Cape Town Sunset Dress', 'Dress inspired by the Cape Town sunset over Table Mountain.', '28b786b8-e49a-46b1-ba99-0e2c0f8c358c', 'both', 38000, 13000, 278, 21, 3, 'approved', false, now() - interval '10 days'),
+('a2222222-2222-2222-2222-222222222222', 'Johannesburg Power Suit', 'Power suit for the modern Johannesburg businessman.', 'de4ad7e1-8160-4f03-b579-8e9eb85c9de6', 'both', 45000, 15000, 234, 17, 2, 'approved', false, now() - interval '8 days'),
+('a3333333-3333-3333-3333-333333333333', 'Durban Beach Bag', 'Beach tote bag inspired by Durban coastal culture.', '2a1b8bb8-c0ad-4089-b5be-ef1388653c5d', 'both', 15000, 5000, 198, 15, 2, 'approved', false, now() - interval '7 days'),
+('a4444444-4444-4444-4444-444444444444', 'Pretoria Heritage Coat', 'Winter coat featuring traditional patterns with modern tailoring.', '5a5af28c-2fc2-4c74-9c9d-a59e6509560e', 'both', 55000, 18000, 267, 20, 3, 'approved', false, now() - interval '6 days'),
+('a5555555-5555-5555-5555-555555555555', 'Soweto Streetwear Set', 'Matching streetwear set inspired by Soweto culture.', 'b0b2f5e6-f229-489f-8dd4-47c5da395374', 'both', 20000, 7000, 345, 26, 5, 'approved', false, now() - interval '5 days'),
+('a6666666-6666-6666-6666-666666666666', 'Eastern Cape Sandals', 'Handcrafted sandals inspired by Eastern Cape coastal culture.', 'ce124f28-4cce-4894-9c24-ddf4d1f293fa', 'both', 16000, 5500, 189, 14, 2, 'approved', false, now() - interval '4 days'),
+('a7777777-7777-7777-7777-777777777777', 'Luxury Bridal Veil', 'Crystal-embellished bridal veil with traditional African lace.', '95b3770a-a1a7-4f5d-a651-e028265996aa', 'exclusive', 45000, 0, 312, 23, 4, 'approved', false, now() - interval '3 days'),
+('a8888888-8888-8888-8888-888888888888', 'Bamboo Weave Jacket', 'Lightweight jacket made from sustainable bamboo weave.', '26765b64-2edb-4710-8eef-8eb81827d006', 'both', 32000, 11000, 178, 13, 2, 'approved', false, now() - interval '2 days'),
+('a9999999-9999-9999-9999-999999999999', 'Recycled Tire Sandals', 'Innovative sandals made from recycled tires.', 'ce124f28-4cce-4894-9c24-ddf4d1f293fa', 'both', 12000, 4000, 156, 11, 1, 'approved', false, now() - interval '1 day'),
+('b1111111-1111-1111-1111-111111111111', 'Durban Fusion Sari', 'Beautiful sari with Durban-inspired tropical print patterns.', '5a5af28c-2fc2-4c74-9c9d-a59e6509560e', 'both', 35000, 12000, 234, 17, 2, 'approved', false, now() - interval '2 days'),
+('b2222222-2222-2222-2222-222222222222', 'Modest Evening Gown', 'Elegant modest evening gown with flowing sleeves.', '95b3770a-a1a7-4f5d-a651-e028265996aa', 'both', 55000, 18000, 189, 14, 1, 'pending', false, now() - interval '1 day'),
+('b3333333-3333-3333-3333-333333333333', 'Pretoria Pride Hoodie', 'Pride hoodie celebrating Pretoria culture and diversity.', 'b0b2f5e6-f229-489f-8dd4-47c5da395374', 'both', 14000, 4500, 167, 12, 1, 'pending', false, now()),
+('b4444444-4444-4444-4444-444444444444', 'Sneaker Collection Vol 1', 'First collection of African-inspired sneakers.', 'ce124f28-4cce-4894-9c24-ddf4d1f293fa', 'both', 25000, 8500, 223, 16, 2, 'pending', false, now()),
+('b5555555-5555-5555-5555-555555555555', 'Ndebele Pride Dress', 'Dress celebrating Ndebele cultural heritage.', '5a5af28c-2fc2-4c74-9c9d-a59e6509560e', 'both', 38000, 13000, 267, 20, 2, 'approved', false, now() - interval '1 day'),
+('b6666666-6666-6666-6666-666666666666', 'Business Heritage Collection', 'Collection of business wear with subtle African elements.', 'de4ad7e1-8160-4f03-b579-8e9eb85c9de6', 'both', 45000, 15000, 198, 14, 1, 'approved', false, now() - interval '1 day'),
+('b7777777-7777-7777-7777-777777777777', 'Future Fashion Dress', 'Experimental dress featuring smart fabric technology.', '28b786b8-e49a-46b1-ba99-0e2c0f8c358c', 'both', 68000, 23000, 145, 10, 0, 'pending', false, now()),
+('b8888888-8888-8888-8888-888888888888', 'Luxury Leather Wallet', 'Premium leather wallet with hand-tooled African patterns.', '2a1b8bb8-c0ad-4089-b5be-ef1388653c5d', 'both', 12000, 4000, 178, 13, 1, 'pending', false, now()),
+('b9999999-9999-9999-9999-999999999999', 'Eco Jumpsuit', 'Sustainable jumpsuit made from organic materials.', '26765b64-2edb-4710-8eef-8eb81827d006', 'both', 28000, 9500, 156, 11, 0, 'pending', false, now()),
+('c1111111-1111-1111-1111-111111111111', 'Setswana Formal Wear', 'Formal wear collection featuring traditional Setswana patterns.', '5a5af28c-2fc2-4c74-9c9d-a59e6509560e', 'both', 42000, 14000, 189, 14, 1, 'pending', false, now()),
+('c2222222-2222-2222-2222-222222222222', 'Fusion Bridal Collection', 'Bridal collection combining Indian and African traditions.', '95b3770a-a1a7-4f5d-a651-e028265996aa', 'both', 85000, 28000, 312, 23, 3, 'pending', false, now()),
+('c3333333-3333-3333-3333-333333333333', 'Durban Active Collection', 'Activewear collection inspired by Durban beach culture.', 'b0b2f5e6-f229-489f-8dd4-47c5da395374', 'both', 22000, 7500, 167, 12, 1, 'pending', false, now()),
+('c4444444-4444-4444-4444-444444444444', 'Zero Waste Dress', 'Dress designed with zero waste pattern cutting.', '26765b64-2edb-4710-8eef-8eb81827d006', 'both', 25000, 8500, 145, 10, 0, 'pending', false, now()),
+('c5555555-5555-5555-5555-555555555555', 'Zulu Pride Collection', 'Collection celebrating Zulu cultural heritage.', '5a5af28c-2fc2-4c74-9c9d-a59e6509560e', 'both', 38000, 13000, 223, 16, 2, 'pending', false, now()),
+('c6666666-6666-6666-6666-666666666666', 'Bloemfontein Youth Collection', 'Youth-focused collection celebrating Bloemfontein culture.', 'b0b2f5e6-f229-489f-8dd4-47c5da395374', 'both', 18000, 6000, 156, 11, 1, 'pending', false, now()),
+('c7777777-7777-7777-7777-777777777777', 'Shangaan Beauty Collection', 'Collection celebrating Shangaan beauty and culture.', '28b786b8-e49a-46b1-ba99-0e2c0f8c358c', 'both', 45000, 15000, 198, 14, 1, 'pending', false, now());
